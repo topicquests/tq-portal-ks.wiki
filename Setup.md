@@ -15,7 +15,7 @@ At the highest level:<br/>
 ## ElasticSearch
 For simplicity, consider these points:<br/>
 * ElasticSearch can be booted right out of the box. This means that you can install it wherever you like, then from the /bin directory, "elasticsearch" or "sudo ./elasticsearch". <br/>
-* In the overall scheme of things, keep thi### s in mind:<br/>
+* In the overall scheme of things, keep this in mind:<br/>
 **ElasticSearch is not authentication protected.**<br/>
 It is wise to run it on its own server on a LAN which is not exposed to the internet.
 
