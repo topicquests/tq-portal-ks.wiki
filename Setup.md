@@ -1,16 +1,16 @@
 # Setting up TQPortalKS.
 
 ## Big Picture
-There are these components to deal with:
-1. TQPortalKS
-2. BacksideServletKS
-3. ElasticSearch
-4. Various configuration settings
+There are these components to deal with:<br/>
+1. TQPortalKS<br/>
+2. BacksideServletKS<br/>
+3. ElasticSearch<br/>
+4. Various configuration settings<br/>
 
-At the highest level:
-1. Configure and boot ElasticSearch
-2. Configure and boot BacksideServletKS
-3. Configure and boot TQPortalKS
+At the highest level:<br/>
+1. Configure and boot ElasticSearch<br/>
+2. Configure and boot BacksideServletKS<br/>
+3. Configure and boot TQPortalKS<br/>
 
 ## ElasticSearch
 For simplicity, consider these points:<br/>
