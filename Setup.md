@@ -20,12 +20,12 @@ For simplicity, consider these points:<br/>
 It is wise to run it on its own server on a LAN which is not exposed to the internet.
 
 ## BacksideServletKS
-
+(note: we substitute ( and ) for left and right XML characters)<br/>
 This platform has a number of different configuration values to be set, and those settings are found in various files in the /config directory. Below, we only describe those values which **must **be changed.<br/>
 ### config-props.xml  (setting up the server)
 * Location of the user database<br/>
-<parameter name="UserDatabasePath" value="c:/data/backside/" /) <!-- CHANGEME --><br/>
-<parameter name="InviteDatabase" value="backsideinvites" /) <!-- CHANGEME --><br/>
+(parameter name="UserDatabasePath" value="c:/data/backside/" /) <!-- CHANGEME --><br/>
+(parameter name="InviteDatabase" value="backsideinvites" /) <!-- CHANGEME --><br/>
 * Definition of this server<br/>
 (parameter name="ServerURL" value="localhost" /)  <!--  probably leave alone --><br/>
 (parameter name="ServerPort" value="8080" /) <!-- ??? CHANGEME if necessary--><br/>
