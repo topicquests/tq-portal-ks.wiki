@@ -48,7 +48,7 @@ NOTE: "name" is the actual name of the index in ElasticSearch. Here, we define a
 "value" is the name of a JSON file which defines the properties of the given index. Each defined index must have a mappings file defined, though some indexes can share the same mappings.<br/>
 ## TQPortalKS
 TQPortalKS uses a JSON file.<br/>
-* config.json<br/>
+### config.json
 {<br/>
   "server": "localhost",<br/>
   "port": "3000",<br/>
