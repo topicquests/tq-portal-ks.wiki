@@ -30,8 +30,8 @@ This platform has a number of different configuration values to be set, and thos
 <parameter name="ServerURL" value="localhost" />  <!--  probably leave alone --><br/>
 <parameter name="ServerPort" value="8080" /> <!-- ??? CHANGEME if necessary--><br/>
 * Default Administrator Credentials<br/>
-<parameter name="DefaultAdminEmail" value="changeMe@changeMe.org" /><br/>
-<parameter name="DefaultAdminPwd" value="changeMe2!" /><br/>
+&lt;parameter name="DefaultAdminEmail" value="changeMe@changeMe.org" /><br/>
+&lt;parameter name="DefaultAdminPwd" value="changeMe2!" /><br/>
 NOTE: default admin credentials allow the portal owner to gain access to administrator functions which include the ability to make any new user at the portal an administrator.<br/>
 ### provider-config.xml (setting up, mostly, ElasticSearch visibility to the system)
 * Pointing to ElasticSearch servers:<br/>
