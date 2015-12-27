@@ -33,6 +33,7 @@ This platform has a number of different configuration values to be set, and thos
 (parameter name="DefaultAdminEmail" value="changeMe@changeMe.org" /)<br/>
 (parameter name="DefaultAdminPwd" value="changeMe2!" /)<br/>
 NOTE: default admin credentials allow the portal owner to gain access to administrator functions which include the ability to make any new user at the portal an administrator.<br/>
+
 ### provider-config.xml (setting up, mostly, ElasticSearch visibility to the system)
 * Pointing to ElasticSearch servers:<br/>
 (list name="Clusters")<br/>
@@ -46,8 +47,9 @@ If a cluster of ElasticSearch servers is defined, add similar parameter lines to
 (/list)<br/>
 NOTE: "name" is the actual name of the index in ElasticSearch. Here, we define a single index, for the topic map.  As more applications are added to the platform, they can have their own indexes defined here.<br/>
 "value" is the name of a JSON file which defines the properties of the given index. Each defined index must have a mappings file defined, though some indexes can share the same mappings.<br/>
+
 ## TQPortalKS
-TQPortalKS uses a JSON file.<br/>
+
 ### config.json
 {<br/>
   "server": "localhost",<br/>
