@@ -31,7 +31,7 @@ This platform has a number of different configuration values to be set, and thos
 (parameter name="ServerPort" value="8080" /) <!-- ??? CHANGEME if necessary--><br/>
 * Default Administrator Credentials<br/>
 (parameter name="DefaultAdminEmail" value="changeMe@changeMe.org" /)<br/>
-&lt;parameter name="DefaultAdminPwd" value="changeMe2!" /)<br/>
+(parameter name="DefaultAdminPwd" value="changeMe2!" /)<br/>
 NOTE: default admin credentials allow the portal owner to gain access to administrator functions which include the ability to make any new user at the portal an administrator.<br/>
 ### provider-config.xml (setting up, mostly, ElasticSearch visibility to the system)
 * Pointing to ElasticSearch servers:<br/>
@@ -47,3 +47,20 @@ If a cluster of ElasticSearch servers is defined, add similar parameter lines to
 NOTE: "name" is the actual name of the index in ElasticSearch. Here, we define a single index, for the topic map.  As more applications are added to the platform, they can have their own indexes defined here.<br/>
 "value" is the name of a JSON file which defines the properties of the given index. Each defined index must have a mappings file defined, though some indexes can share the same mappings.<br/>
 ## TQPortalKS
+TQPortalKS uses a JSON file.<br/>
+* config.json<br/>
+{<br/>
+  "server": "localhost",<br/>
+  "port": "3000",<br/>
+  "brand": "TopicQuests Portal",<br/>
+  "portalIsPrivate": false,<br/>
+  "invitationOnly": true,<br/>
+  "backsideHost" : "localhost",<br/>
+  "backsidePort" : "8080"<br/>
+}<br/>
+* port: defines the port on which the node.js server will run<br/>
+* brand: defines what is stated in the menu bar<br/>
+* portalIsPrivate:  true means this portal will always jump to Login when not authenticated.<br/>
+* invitationOnly: true means that nobody can signup for an account if their email is not already on an invitation list; it's an administrative function to add emails to that list.<br/>
+* backsideHost: where to go looking for BacksideServletKS. This example is for the host running on the same server as this client. Typically, it will be, e.g. "http://<server>"<br/>
+* backsidePort: typically 8080, but must match the value set in config-props.xml as described above.<br/>
