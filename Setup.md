@@ -57,6 +57,7 @@ NOTE: "name" is the actual name of the index in ElasticSearch. Here, we define a
   "brand": "TopicQuests Portal",<br/>
   "portalIsPrivate": false,<br/>
   "invitationOnly": true,<br/>
+  "showSource": true,<br/>
   "backsideHost" : "localhost",<br/>
   "backsidePort" : "8080"<br/>
 }<br/>
@@ -64,5 +65,6 @@ NOTE: "name" is the actual name of the index in ElasticSearch. Here, we define a
 * brand: defines what is stated in the menu bar<br/>
 * portalIsPrivate:  true means this portal will always jump to Login when not authenticated.<br/>
 * invitationOnly: true means that nobody can signup for an account if their email is not already on an invitation list; it's an administrative function to add emails to that list.<br/>
+* showSource: true means that the topic being viewed will also show, on the Source tab, the JSON string that is that topic.  This is useful for debugging and development; it should be set to false for production.<br/>
 * backsideHost: where to go looking for BacksideServletKS. This example is for the host running on the same server as this client. Typically, it will be, e.g. "http://<server>"<br/>
 * backsidePort: typically 8080, but must match the value set in config-props.xml as described above.<br/>
