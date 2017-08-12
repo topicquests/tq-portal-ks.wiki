@@ -33,9 +33,8 @@ This will result in something like the following (in example below, "szpak" is m
 
 To check the Elastic Search version:
 
-`szpak$ elasticsearch -version`
-
-`Version: 2.4.5, Build: c849dd1/2017-04-24T16:18:17Z, JVM: 1.8.0_131`
+    szpak$ elasticsearch -version
+    Version: 2.4.5, Build: c849dd1/2017-04-24T16:18:17Z, JVM: 1.8.0_131
 
 Once this is installed, go to Terminal/iTerm, open a tab/window, and give the elasticsearch command (directory doesn't matter):
 
