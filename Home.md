@@ -17,7 +17,7 @@ The simplest install of Elastic Search uses [brew](https://brew.sh):
 
 `$ brew install elasticsearch`
 
-You can also specify a specific version of Elastic Search to install.
+You can also specify a specific version of Elastic Search to install ([this page](http://effectif.com/mac-os-x/installing-specific-version-of-homebrew-formula) might help).
 
 This will result in something like the following (in example below, "szpak" is my username):
 
