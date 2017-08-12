@@ -11,7 +11,7 @@ The following instructions for installing and getting under way with the system 
 ## Elastic Search
 Requirement: Java 8.
 
-The simplest install of Elastic Search use brew:
+The simplest install of Elastic Search uses [brew](https://brew.sh):
 
 `$ brew install elastic search`
 
