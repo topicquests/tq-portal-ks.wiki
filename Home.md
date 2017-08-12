@@ -41,6 +41,8 @@ Once this is installed, go to Terminal/iTerm, open a tab/window, and give the el
 
 `$ elasticsearch`
 
+To terminate, use Control-C.
+
 ## backside-servlet-ks
 
 ## TQPortalKs
