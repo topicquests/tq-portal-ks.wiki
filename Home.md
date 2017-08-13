@@ -13,7 +13,7 @@ Requirement: Java 8.
 
 ElasticSearch version: 2.4
 
-The simplest install of Elastic Search uses [brew](https://brew.sh):
+The simplest Macintosh install of Elastic Search uses [brew](https://brew.sh):
 
 `$ brew install elasticsearch`
 
@@ -43,9 +43,27 @@ Once this is installed, go to Terminal/iTerm, open a tab/window, and give the el
 
 To terminate, use Control-C.
 
+An alternative for Windows is to visit https://www.elastic.co/downloads/past-releases/elasticsearch-2-4-6 and download that (the latest in the 2+ series -- Note: we do not run the 5+ or 6+ versions yet). Just download the zip, open it, and boot it as is.
+
+Note that if you install ElasticSearch in a directory which has security properties, you might run into  problems booting. ElasticSearch does not want you to run it as root.
+
 ## backside-servlet-ks
+If you build this platform with maven, it will leave a *fat jar* in the /target directory. The run.bat and run.sh scripts work directly from that. But, it's advised not to boot the system until you have worked through the configuration settings. See the *Setup* page in this wiki for more on that.
+
+Note that you will be configuring a default admin email and password. They do not represent any particular person, but could. When you later boot TQPortal, you will authenticate with the default admin credentials in order to set yourself, as owner, to admin credentials.
+
+ElasticSearch must be running before booting backside-servlet-ks.
+
+Boot the servlet with run.bat or run.sh<br/>
+When it boots, it will take a while to configure ElasticSearch with the core topic map, and configure the user database with the default admin.
 
 ## TQPortalKs
+
+TQPortal must be installed with *npm install*.
+It is useful to configure the system before first booting it. See the *Setup* page in this wiki for more.
+When backside-servlet-ks is running, then boot TQPortal:
+
+node app.js
 
 ## Bringing up the Front End
 
