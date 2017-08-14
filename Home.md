@@ -96,7 +96,7 @@ To run it, make sure that both Elastic Search and backside-servlet-ks are runnin
 
 `$ node app.js`
 
-The front end will now be running on port 300.
+The front end will now be running on port 3000.
 
 It is useful to configure the system before first booting it. See the *Setup* page in this wiki for more.
 
