@@ -53,13 +53,13 @@ Note that if you install ElasticSearch in a directory which has security propert
 
 Bring the backside-servlet-ks project down locally:
 
-`$ cd /github`
-`$ git clone https://github.com/topicquests/backside-servlet-ks.git`
+    $ cd /github
+    $ git clone https://github.com/topicquests/backside-servlet-ks.git
 
 Build the project:
 
-`$ cd backside-servlet-ks
-$ mvn clean install -Dgpg.skip -DskipTests`
+    $ cd backside-servlet-ks
+    $ mvn clean install -Dgpg.skip -DskipTests
 
 To run it, first make sure that Elastic Search is running, and then
 
