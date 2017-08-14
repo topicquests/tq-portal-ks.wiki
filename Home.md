@@ -15,7 +15,8 @@ ElasticSearch version: 2.4
 
 The simplest Macintosh install of Elastic Search uses [brew](https://brew.sh):
 
-`$ brew install elasticsearch`
+    $ brew update
+    $ brew install elasticsearch
 
 You can also specify a specific version of Elastic Search to install ([this page](http://effectif.com/mac-os-x/installing-specific-version-of-homebrew-formula) might help).
 
@@ -53,6 +54,12 @@ Note that if you install ElasticSearch in a directory which has security propert
 
 ## backside-servlet-ks
 
+Requirements: Java 8, Maven
+
+To install Maven on Mac:
+    $ brew update
+    $ brew install maven
+
 Bring the backside-servlet-ks project down locally:
 
     $ cd /github
@@ -69,11 +76,11 @@ To run it, first make sure that Elastic Search is running, and then
 
 (On Windows, run.bat)
 
-Backside-servlet-ks will run on port 808. 
+Backside-servlet-ks will run on port 8080. 
 
 When it boots, it will take a while to configure ElasticSearch with the core topic map, and configure the user database with the default admin.
 
-If you build this platform with maven, it will leave a *fat jar* in the /target directory. The run.bat and run.sh scripts work directly from that. But, it's advised not to boot the system until you have worked through the configuration settings. See the *Setup* page in this wiki for more on that.
+Building this platform with maven leaves a *fat jar* in the /target directory. The run.bat and run.sh scripts work directly from that. But, it's advised not to boot the system until you have worked through the configuration settings. See the *Setup* page in this wiki for more on that.
 
 Note that you will be configuring a default admin email and password. They do not represent any particular person, but could. When you later boot TQPortal, you will authenticate with the default admin credentials in order to set yourself, as owner, to admin credentials.
 
