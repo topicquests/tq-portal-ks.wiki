@@ -50,14 +50,30 @@ An alternative for Windows is to visit https://www.elastic.co/downloads/past-rel
 Note that if you install ElasticSearch in a directory which has security properties, you might run into  problems booting. ElasticSearch does not want you to run it as root.
 
 ## backside-servlet-ks
+
+Bring the backside-servlet-ks project down locally:
+
+`$ cd /github`
+`$ git clone https://github.com/topicquests/backside-servlet-ks.git`
+
+Build the project:
+
+`$ cd backside-servlet-ks
+$ mvn clean install -Dgpg.skip -DskipTests`
+
+To run it, first make sure that Elastic Search is running, and then
+
+`$ ./run.sh`
+
+(On Windows, run.bat)
+
+When it boots, it will take a while to configure ElasticSearch with the core topic map, and configure the user database with the default admin.
+
 If you build this platform with maven, it will leave a *fat jar* in the /target directory. The run.bat and run.sh scripts work directly from that. But, it's advised not to boot the system until you have worked through the configuration settings. See the *Setup* page in this wiki for more on that.
 
 Note that you will be configuring a default admin email and password. They do not represent any particular person, but could. When you later boot TQPortal, you will authenticate with the default admin credentials in order to set yourself, as owner, to admin credentials.
 
-ElasticSearch must be running before booting backside-servlet-ks.
 
-Boot the servlet with run.bat or run.sh<br/>
-When it boots, it will take a while to configure ElasticSearch with the core topic map, and configure the user database with the default admin.
 
 ## TQPortalKs
 
