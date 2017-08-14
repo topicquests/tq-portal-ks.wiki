@@ -61,7 +61,7 @@ To install Maven on Mac:
     $ brew update
     $ brew install maven
 
-Bring the backside-servlet-ks project down locally:
+Bring the backside-servlet-ks project down locally (assuming you have a top-level directory called github):
 
     $ cd /github
     $ git clone https://github.com/topicquests/backside-servlet-ks.git
@@ -88,7 +88,7 @@ Note that you will be configuring a default admin email and password. They do no
 
 ## TQPortalKs
 
-Requirement: [Node](https://nodejs.org/) must be installed on your system.
+Requirement: [Node](https://nodejs.org/) must be installed on your system ([short tutorial](https://nodesource.com/blog/installing-nodejs-tutorial-mac-os-x/) for Mac if you need it).
 
 Bring the TQPortalKS project down locally:
 
