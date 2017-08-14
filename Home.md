@@ -41,6 +41,8 @@ Once this is installed, go to Terminal/iTerm, open a tab/window, and give the el
 
 `$ elasticsearch`
 
+This starts Elastic Search on port 9200.
+
 To terminate, use Control-C.
 
 ### Windows Notes
@@ -67,6 +69,8 @@ To run it, first make sure that Elastic Search is running, and then
 
 (On Windows, run.bat)
 
+Backside-servlet-ks will run on port 808. 
+
 When it boots, it will take a while to configure ElasticSearch with the core topic map, and configure the user database with the default admin.
 
 If you build this platform with maven, it will leave a *fat jar* in the /target directory. The run.bat and run.sh scripts work directly from that. But, it's advised not to boot the system until you have worked through the configuration settings. See the *Setup* page in this wiki for more on that.
@@ -74,15 +78,31 @@ If you build this platform with maven, it will leave a *fat jar* in the /target 
 Note that you will be configuring a default admin email and password. They do not represent any particular person, but could. When you later boot TQPortal, you will authenticate with the default admin credentials in order to set yourself, as owner, to admin credentials.
 
 
-
 ## TQPortalKs
 
-TQPortal must be installed with *npm install*.
+Requirement: [Node](https://nodejs.org/) must be installed on your system.
+
+Bring the TQPortalKS project down locally:
+
+    $ cd /github
+    $ git clone https://github.com/topicquests/tqportalks.git
+
+Build the project and install dependencies:
+
+    $ cd TQPortalKS
+    $ npm install
+
+To run it, make sure that both Elastic Search and backside-servlet-ks are running, and then
+
+`$ node app.js`
+
+The front end will now be running on port 300.
+
 It is useful to configure the system before first booting it. See the *Setup* page in this wiki for more.
-When backside-servlet-ks is running, then boot TQPortal:
 
-node app.js
 
-## Bringing up the Front End
+## Browser
+
+With Elastic Search, backside-servlet-ks, and TQPortalKS running, you can now access the system by pointing your browser to localhost:3000.
 
 ### Registering and Signing In
