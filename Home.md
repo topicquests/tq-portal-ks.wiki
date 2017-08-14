@@ -114,3 +114,9 @@ It is useful to configure the system before first booting it. See the *Setup* pa
 With Elastic Search, backside-servlet-ks, and TQPortalKS running, you can now access the system by pointing your browser to localhost:3000.
 
 ### Registering and Signing In
+
+The config.json file in TQPortalKS is set by default to allow anyone to register and then sign in. This is controlled by the line:
+
+    "invitationOnly": false,
+
+Setting that to true means that the portal Admin needs to add a prospective user's email to an invite list before they can successfully register.
