@@ -57,6 +57,7 @@ Note that if you install ElasticSearch in a directory which has security propert
 Requirements: Java 8, Maven
 
 To install Maven on Mac:
+
     $ brew update
     $ brew install maven
 
