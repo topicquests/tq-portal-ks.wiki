@@ -43,7 +43,9 @@ Once this is installed, go to Terminal/iTerm, open a tab/window, and give the el
 
 To terminate, use Control-C.
 
-An alternative for Windows is to visit https://www.elastic.co/downloads/past-releases/elasticsearch-2-4-6 and download that (the latest in the 2+ series -- Note: we do not run the 5+ or 6+ versions yet). Just download the zip, open it, and boot it as is.
+### Windows Notes
+
+An alternative for Windows is to visit https://www.elastic.co/downloads/past-releases/elasticsearch-2-4-6 and download the latest in the 2.4 series (Note: we do not run the 5+ or 6+ versions yet). Just download the zip, open it, and boot it as is.
 
 Note that if you install ElasticSearch in a directory which has security properties, you might run into  problems booting. ElasticSearch does not want you to run it as root.
 
